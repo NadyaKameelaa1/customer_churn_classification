@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-model = joblib.load('model_rf.pkl')
+model = joblib.load('bestRF_customerchurn.joblib')
 
 st.set_page_config(page_title="Customer Churn Classifier", page_icon="💡")
 st.title("💡 Customer Churn Prediction (Random Forest)")
@@ -45,3 +45,4 @@ if st.button("Prediksi"):
 
 st.markdown("---")
 st.caption("Dibuat untuk latihan seleksi LKS - Machine Learning | Model: Random Forest | By: nadya 💙")
+
